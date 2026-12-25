@@ -51,9 +51,9 @@ while [ "$#" -gt 0 ]; do
 done
 
 
-python metadata-extractor.py --html-file=$html_file --cookie=$cookie_file
-python playlist-extractor.py --html-file=$html_file --cookie=$cookie_file
-python donwload_song.py  --metadata=metadata.json --cookie=$cookie_file
+python metadata-extractor.py --html-file $html_file
+python playlist-extractor.py --html-file $html_file
+python donwload_song.py  -m metadata.json -c $cookie_file
 for f in ./downloads/*.m4a; do ffmpeg -i "$f" -codec:v copy -codec:a libmp3lame -q:a 2 "${f%.m4a}.mp3"; done
 rm -rf downloads/*.m4a
 #mv downloads/*.mp3 $path/
