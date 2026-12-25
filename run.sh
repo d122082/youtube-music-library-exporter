@@ -40,7 +40,7 @@ while [ "$#" -gt 0 ]; do
             shift
             ;;
         -h|--help)
-            echo "Usage: $0 [--html-file=FILENAME] [--cookie=COOKIE_FILE]"
+            echo "Usage: $0 [--html-file FILENAME] [--cookie COOKIE_FILE]"
             exit 0
             ;;
         *)
