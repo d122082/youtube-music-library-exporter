@@ -43,6 +43,10 @@ pip3 install bgutil-ytdlp-pot-provider
 sudo docker run --name bgutil-provider -d -p 127.0.0.1:4416:4416 --init brainicism/bgutil-ytdlp-pot-provider
 sudo docker start bgutil-provider
 
+---
+sudo podman run --name bgutil-provider -d -p 127.0.0.1:4416:4416 --init docker.io/brainicism/bgutil-ytdlp-pot-provider
+sudo podman start bgutil-provider
+
 ----- Stop Python venv
 deactivate
 
